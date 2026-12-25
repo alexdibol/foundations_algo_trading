@@ -4,6 +4,8 @@
 
 A three-volume teaching and research collection with 25 companion Google Colab notebooks. The curriculum moves from transparent, time-aware experiments to machine learning and finally to portfolio decisions, execution, and governed AI trading systems.
 
+**[Listen to the audio class](https://drive.google.com/file/d/1D5OtVm5-law4kBKAE6SuWmG3YVoZOqrk/view?usp=sharing)**
+
 ## The collection
 
 The three second-edition volumes are in the [book folder](book/). Together they develop a research workflow from the construction of reliable market data to the design of an auditable AI trading platform. Each chapter has a corresponding notebook for experimentation.
