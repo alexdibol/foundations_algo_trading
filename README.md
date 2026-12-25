@@ -6,11 +6,37 @@ A three-volume teaching and research collection with 25 companion Google Colab n
 
 ## The collection
 
-| Volume | Focus | Chapters |
-| --- | --- | --- |
-| [I — Foundations & Backtesting Core](book/foundations-volume-1-second-edition.pdf) | Market data, first-principles Python, returns and risk, causal features, realistic backtests, trend, mean reversion, factors, and volatility targeting | 1–10 |
-| [II — Machine Learning for Trading](book/foundations-volume-2-second-edition.pdf) | Supervised forecasting, regularization, model selection, neural networks, regime detection, and news and sentiment | 11–15 |
-| [III — Portfolio, Execution & Deployment](book/foundations-volume-3-second-edition.pdf) | Portfolio optimization, sizing, costs, reinforcement learning, multi-strategy systems, model risk, governance, infrastructure, and agentic assistants | 16–25 |
+The three second-edition volumes are in the [book folder](book/). Together they develop a research workflow from the construction of reliable market data to the design of an auditable AI trading platform. Each chapter has a corresponding notebook for experimentation.
+
+### [Volume I — Foundations & Backtesting Core](book/foundations-volume-1-second-edition.pdf)
+
+**Chapters 1–10 · From market observations to credible experiments**
+
+Volume I establishes the mechanics behind systematic trading. It examines how prices and market data are formed, how timestamps, calendars and corporate actions affect interpretation, and why an observed price may differ from a tradable one. A transparent Python toolbox builds calculations from first principles, including returns, variance, covariance, drawdowns and portfolio exposures.
+
+The volume then develops time-series analysis, causal feature engineering and backtesting. It asks what information was available at each decision, how orders and costs enter a simulation, and how to detect leakage or overly generous assumptions. Trend following, mean reversion and pairs, cross-sectional factors, and volatility targeting serve as controlled experiments in strategy design and risk measurement.
+
+The companion notebooks emphasize readable calculations and synthetic data, where timing and signal structure can be controlled. Readers can use these experiments to understand failure modes before testing against real market data.
+
+### [Volume II — Machine Learning for Trading](book/foundations-volume-2-second-edition.pdf)
+
+**Chapters 11–15 · From predictive hypotheses to time-aware evaluation**
+
+Volume II introduces machine learning within the research discipline established in Volume I. It covers target and horizon design, feature selection, baseline forecasts, loss functions and the translation of predictions into positions. Walk-forward evaluation preserves chronology and helps reveal whether a model generalizes to unseen periods.
+
+Regularization, hyperparameter selection and neural networks are examined through the risks of overfitting and unstable relationships. Hidden Markov models provide a way to study changing market regimes, while event-driven and news or sentiment approaches explore information arriving at identifiable times.
+
+The notebooks support comparisons between models and simple baselines, with attention to leakage, capacity, diagnostics and performance after trading frictions. The central question is whether predictive information remains useful out of sample across changing conditions.
+
+### [Volume III — Portfolio, Execution & Deployment](book/foundations-volume-3-second-edition.pdf)
+
+**Chapters 16–25 · From signals to an accountable trading system**
+
+Volume III turns forecasts into portfolio and operational decisions. It develops portfolio construction under constraints, position sizing, leverage and risk budgets, then examines transaction costs, slippage and market microstructure. Reinforcement learning introduces sequential decisions under costs, and multi-strategy systems show how allocations across strategies and horizons interact.
+
+The later chapters address model risk, explainability and robustness through stress tests and documented evidence. Data governance and regulatory context, infrastructure, implementation pathways and monitoring connect research prototypes to operational controls. AI-native assistants and agentic architectures are considered alongside auditability and human oversight.
+
+The capstone brings these elements together in a full AI trading system, with explicit interfaces, manifests and evaluation criteria. The notebooks provide a laboratory for examining how allocation, execution, risk controls and governance affect the behavior of the complete system.
 
 ## How to use the notebooks
 
